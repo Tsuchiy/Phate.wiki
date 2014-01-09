@@ -193,7 +193,7 @@ Proxy,Trusted通信機能などを内包
     PhateMbga::deleteTextData(array $ids, string $textDataGroup) ..テキストを削除する
     PhateMbga::hasNGWord(string $textData) ..NGワードが含まれている場合はtrueを返す
     PhateMbga::getPeople([string $userId]) ..ユーザ情報を取得する、$userId省略時はログインユーザ自身
-    PhateMbga::getFriends([[int $count], int $statIndex]) ..mbgaサイトでの友だちの情報を取得する
+    PhateMbga::getFriends(\[\[int $count], int $statIndex]) ..mbgaサイトでの友だちの情報を取得する
     PhateMbga::getAvatar(array $idArray [,$size [,$view]]) ..AvatarのURLを取得する
     PhateMbga::isOnBlackList(string $fromUserId, string $toUserId) ..fromUserがtoUserをブラックリストに登録していたらtrue
     PhateMbga::registerPayment(string $callbackUrl, string $finishUrl, PhateMbgaPaymentEntryObject $obj) ..購入リクエストを作成し、urlとpaymentIdを返却する
