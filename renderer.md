@@ -56,9 +56,9 @@ Twigを用いてレンダリングし、出力します。
 例
 
 
-        $headerTplFile = CHITOSE_PROJECT_VIEWS_DIR . '/templates/common/header.tpl';
-        $footerTplFile = CHITOSE_PROJECT_VIEWS_DIR . '/templates/common/footer.tpl';
-        $tplFile = CHITOSE_PROJECT_VIEWS_DIR . '/templates/test/twigTemplate.tpl';
+        $headerTplFile = PHATE_PROJECT_VIEWS_DIR . '/templates/common/header.tpl';
+        $footerTplFile = PHATE_PROJECT_VIEWS_DIR . '/templates/common/footer.tpl';
+        $tplFile = PHATE_PROJECT_VIEWS_DIR . '/templates/test/twigTemplate.tpl';
 
         $users = array('Taro','Jiro','Hanako','George');
         $param = array('userId' => 99999 ,'aaa' => '?&!_|', 'users' => $users);
