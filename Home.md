@@ -101,13 +101,13 @@ autoloadのためにファイル名は"(クラス名).class.php"で記述して�
 
 ## 各機能詳細について
 
-### [動作システム環境](module.md "module")
+### [動作システム環境](wiki/module "module")
 
-### [設定ファイル](config.md "config")
+### [設定ファイル](wiki/config "config")
 
-### [基本ライブラリ](library.md "library")
+### [基本ライブラリ](wiki/library "library")
 
-### [レンダラ](renderer.md "renderer")
+### [レンダラ](wiki/renderer "renderer")
 
-### [プロジェクトコーディング](coding.md "coding")
+### [プロジェクトコーディング](wiki/coding "coding")
 
